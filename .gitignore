@@ -16,14 +16,9 @@ logs
 *.log
 
 # Env files
-.env
-.env.development
-.env.test
-.env.production
 !.env.example
 
 # IDE / OS
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea
@@ -41,3 +36,4 @@ prisma/generated
 # Temp
 .temp
 .tmp
+config.bat
